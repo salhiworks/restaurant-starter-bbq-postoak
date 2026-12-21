@@ -1,0 +1,1923 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Chicago",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 9,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+        "name": "By the pound",
+        "items": [
+          {
+            "id": "965762e7-f22e-4669-abf5-1b7611cd4dcf",
+            "name": "Brisket",
+            "image": "photos/brisket.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "499dc7ce-3696-4ee6-8a3c-c98e154d0416",
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "356d12b1-8e2b-438f-8cd4-96885f8e8718",
+                "name": "¼ lb",
+                "price": 900,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b896bcf4-32f5-4059-9f4c-e301ada2a729",
+                "name": "½ lb",
+                "price": 1750,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "58f44442-e421-4fa1-a102-de888fe483b5",
+                "name": "1 lb",
+                "price": 3400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.383Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "Prime brisket rubbed with salt and coarse pepper, smoked about fourteen hours.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "76c18b99-3204-46ea-be42-2246d7220310",
+            "name": "Pork ribs",
+            "image": "photos/pork-ribs.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "02a9dfbd-df16-42a1-9274-c0cdf869bccb",
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "441c0378-b723-4ada-b9bd-e0b09a13de76",
+                "name": "½ lb",
+                "price": 1400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "31daf715-d0ff-44ac-8b24-52a6c822c71d",
+                "name": "1 lb",
+                "price": 2700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d2c4db4d-5b2e-456d-a3f8-f1a5954a7fd7",
+                "name": "Full rack",
+                "price": 6200,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.396Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "Spare ribs with a black-pepper and brown-sugar bark, or baby backs.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "53b9166e-958d-42fd-aab7-f70fa91cada6",
+            "name": "Beef rib",
+            "image": "photos/beef-rib.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "84ea07d7-6db7-40fd-9c0b-3d4c47fc7cde",
+                "name": "½ lb",
+                "price": 2000,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "6d956c37-3b04-47b1-97c9-e043966a78ed",
+                "name": "1 lb",
+                "price": 3900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T15:58:10.548Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "A single plate short rib, about a pound and a half on the bone. Always the first to go.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b91f7f36-1b52-4d78-b9ee-40f00c7c3724",
+            "name": "Turkey",
+            "image": "photos/turkey.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "711593e3-339e-44d8-b411-b54ca32e3904",
+                "name": "¼ lb",
+                "price": 700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4a857692-d363-4314-baaa-b092e3374632",
+                "name": "½ lb",
+                "price": 1350,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "29654c89-4e8a-4ff9-b5d6-341ee3fbfde0",
+                "name": "1 lb",
+                "price": 2600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.410Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "Whole breast brushed with butter, smoked until it barely holds together.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ab1b0ff7-cbed-4aa1-8984-01874df54f65",
+            "name": "Pulled pork",
+            "image": "photos/pulled-pork.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "07d70b63-8180-4dc6-aa70-8e1bffc22f4f",
+                "name": "¼ lb",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2def43d0-d003-461b-b9c0-c9c8823fc24b",
+                "name": "½ lb",
+                "price": 1250,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4b307c9e-9d0f-43d2-ad72-6005fc5ab47e",
+                "name": "1 lb",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.417Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "Shoulder smoked until it falls apart, pulled by hand and tossed in its own juices.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c2a9d510-852b-462f-be0f-9d8e901ef1d2",
+            "name": "Sausage",
+            "image": "photos/sausage.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b860a460-f8db-4369-8a78-84325123230f",
+              "c6c918d4-e004-4288-8cc8-d169648bd31d",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [
+              {
+                "id": "de5e7792-7c77-43bf-81dc-dbdf485a033f",
+                "name": "One link",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "969f19cf-4a8f-4030-9d1b-0cdfac587f1c",
+                "name": "Three links",
+                "price": 1800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.424Z",
+            "categoryId": "34e2b146-20a4-4b91-bd96-84440d7292a5",
+            "description": "Coarse-ground links made here and smoked in natural casings. Hot guts are beef with garlic and red chile.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.358Z",
+        "description": "Smoked overnight over post oak, sliced when you order and weighed on butcher paper. Pickles, onion and white bread come free."
+      },
+      {
+        "id": "86850cef-e163-4b7c-b825-4c353aed723d",
+        "name": "Plates & trays",
+        "items": [
+          {
+            "id": "01a432be-0ef3-401f-9ec7-3d9635ffa759",
+            "name": "Two-meat plate",
+            "image": "photos/two-meat.jpg",
+            "price": 2400,
+            "visible": true,
+            "groupIds": [
+              "20a6538b-aa5a-4181-a6ad-2dcb7bf2560f",
+              "7bbb1a11-4ef4-4ab9-8016-f1c2ef62d6c9",
+              "b976e2ac-d6ac-4e33-855a-993c1e91887c",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.430Z",
+            "categoryId": "86850cef-e163-4b7c-b825-4c353aed723d",
+            "description": "Two meats, two sides, pickles, onion and bread.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fafc5331-3bc9-440d-a93b-91a26caeeeb4",
+            "name": "Three-meat plate",
+            "image": null,
+            "price": 3100,
+            "visible": true,
+            "groupIds": [
+              "291bc41a-0095-4a9e-876f-06ed30eefa3a",
+              "7bbb1a11-4ef4-4ab9-8016-f1c2ef62d6c9",
+              "b976e2ac-d6ac-4e33-855a-993c1e91887c",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.435Z",
+            "categoryId": "86850cef-e163-4b7c-b825-4c353aed723d",
+            "description": "Three meats, two sides, pickles, onion and bread.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9bd9bb85-2804-4859-837a-459802047ef8",
+            "name": "The tray for four",
+            "image": "photos/tray.jpg",
+            "price": 11800,
+            "visible": true,
+            "groupIds": [
+              "6e3de43a-4362-49a9-b137-78de89bf2fd3",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.442Z",
+            "categoryId": "86850cef-e163-4b7c-b825-4c353aed723d",
+            "description": "A pound of brisket, a pound of pork ribs, four links, three pints of sides, pickles, onion and a loaf of white bread.",
+            "dietaryTags": [],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.363Z",
+        "description": "Meat, sides and bread on one tray, for one or for the table."
+      },
+      {
+        "id": "9962fa99-0f3a-47c9-a4e9-8e7ceabfbe6c",
+        "name": "Sandwiches",
+        "items": [
+          {
+            "id": "7ef39e56-28d8-47f6-9197-5132982cadf5",
+            "name": "Chopped brisket",
+            "image": "photos/sandwich.jpg",
+            "price": 1400,
+            "visible": true,
+            "groupIds": [
+              "4d2ab382-ded4-44a4-a5e5-0eb6233a82be",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.448Z",
+            "categoryId": "9962fa99-0f3a-47c9-a4e9-8e7ceabfbe6c",
+            "description": "Chopped brisket ends with pickles and onion on a toasted bun.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b274ab5c-5f04-4af5-b184-202445e2d36b",
+            "name": "Pulled pork sandwich",
+            "image": null,
+            "price": 1250,
+            "visible": true,
+            "groupIds": [
+              "4d2ab382-ded4-44a4-a5e5-0eb6233a82be",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.453Z",
+            "categoryId": "9962fa99-0f3a-47c9-a4e9-8e7ceabfbe6c",
+            "description": "Pulled pork piled high, vinegar slaw on top.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2abbdc1f-b2fc-4bf6-9812-65c04f770e55",
+            "name": "Sausage wrap",
+            "image": null,
+            "price": 900,
+            "visible": true,
+            "groupIds": [
+              "b860a460-f8db-4369-8a78-84325123230f",
+              "4d2ab382-ded4-44a4-a5e5-0eb6233a82be",
+              "43f6cc93-8548-4fdf-99bc-182b599c1c59"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.458Z",
+            "categoryId": "9962fa99-0f3a-47c9-a4e9-8e7ceabfbe6c",
+            "description": "A link split and griddled, wrapped in white bread with pickles and onion.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.367Z",
+        "description": "On a toasted bun, sauce on the side."
+      },
+      {
+        "id": "1501f578-ee52-4595-9cef-c655a0e193bb",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "8c7c817e-cc83-4ab2-9015-c43dbff2ddce",
+            "name": "Mac & cheese",
+            "image": "photos/mac.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "df1e0a84-f1b7-41a1-989d-29f5b8499080",
+                "name": "Half pint",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "46780714-a407-441b-bc58-322917ba8db2",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8af56c0b-9fc3-4bb4-adaf-7138c497a933",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.463Z",
+            "categoryId": "1501f578-ee52-4595-9cef-c655a0e193bb",
+            "description": "Elbows baked with sharp cheddar and a crisp top.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "54b2cb49-7fba-4acd-b849-e4581f9369ff",
+            "name": "Potato salad",
+            "image": "photos/potato-salad.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "d175a81b-333d-440f-a8ad-0e5f8fd03ec5",
+                "name": "Half pint",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e6cf3d6b-4073-4def-a7ba-592df7976c16",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d77936ab-5b6b-4c13-b515-19b9c7787f85",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.470Z",
+            "categoryId": "1501f578-ee52-4595-9cef-c655a0e193bb",
+            "description": "Red potatoes, yellow mustard, dill pickle and celery.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "dd405eb7-0735-4e52-87ff-8c2abdfbd3c4",
+            "name": "Pinto beans",
+            "image": "photos/beans.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "3cf33cf7-da77-4714-921b-81da9b0f0aed",
+                "name": "Half pint",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "181a2ee3-bdda-4507-8d1e-32bceac6d142",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2fa3e5d2-e5e7-426c-ae5a-6d3e8ad8c9d1",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.476Z",
+            "categoryId": "1501f578-ee52-4595-9cef-c655a0e193bb",
+            "description": "Slow-cooked with chile and brisket trimmings.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7c3a455f-ded8-4d90-8d09-5b5e2e55106e",
+            "name": "Vinegar slaw",
+            "image": "photos/slaw.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "a2d4fa9d-0b49-47e6-ba95-2b71caf926be",
+                "name": "Half pint",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "16695873-0ad5-4f0c-b0ea-66a8541541b1",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "6aac2a3e-5209-4624-b1a3-9903d62b7841",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.482Z",
+            "categoryId": "1501f578-ee52-4595-9cef-c655a0e193bb",
+            "description": "Cabbage and carrot in cider vinegar, no mayo. Cold and sharp.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7a3cb080-da6e-45b7-844e-b43243791ac4",
+            "name": "Creamed corn",
+            "image": "photos/creamed-corn.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "db49e79b-307c-46a0-bbc0-33caf4e44d96",
+                "name": "Half pint",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "bd2110cf-2847-4219-8f52-fd7efb01cb81",
+                "name": "Pint",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "45ff9d3f-c88d-4469-8cdf-42e9acd7a800",
+                "name": "Quart",
+                "price": 1550,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.487Z",
+            "categoryId": "1501f578-ee52-4595-9cef-c655a0e193bb",
+            "description": "Sweet corn cooked down with cream and a little jalapeño.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.371Z",
+        "description": "Made every morning. Half pint for one, quart for the table."
+      },
+      {
+        "id": "f3238139-9c6e-40c1-9ed1-5164462ea1fe",
+        "name": "Sweets",
+        "items": [
+          {
+            "id": "7cd907d9-a98d-42d8-b407-4f589b86df8e",
+            "name": "Banana pudding",
+            "image": "photos/banana-pudding.jpg",
+            "price": 650,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.493Z",
+            "categoryId": "f3238139-9c6e-40c1-9ed1-5164462ea1fe",
+            "description": "Vanilla custard, ripe banana and vanilla wafers, layered in a cup.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8104497c-2f28-4270-a310-19aad2585138",
+            "name": "Pecan pie",
+            "image": "photos/pecan-pie.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "d9537310-e94d-46b8-9f56-825f8fac91d7",
+                "name": "Slice",
+                "price": 700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "269b47db-7f67-447d-a0b1-cd0e2fcd0ecb",
+                "name": "Whole pie",
+                "price": 3800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.497Z",
+            "categoryId": "f3238139-9c6e-40c1-9ed1-5164462ea1fe",
+            "description": "Texas pecans in a dark brown-sugar filling. Whole pies for a day you choose ahead.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.375Z",
+        "description": "Made here, a few every day."
+      },
+      {
+        "id": "26dfcdb4-71d4-46bb-b6e6-73b477c4b007",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "e1f7aafe-8b6e-4376-843c-89f3180b05af",
+            "name": "Iced tea",
+            "image": "photos/iced-tea.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ceb27299-699f-4e3e-87b3-9db0e26d56b3"
+            ],
+            "variants": [
+              {
+                "id": "0cbe768f-d70c-490b-b70a-5f2211e4e306",
+                "name": "Regular",
+                "price": 325,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "955478a2-1576-4234-ba9b-811f91794567",
+                "name": "Large",
+                "price": 425,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.503Z",
+            "categoryId": "26dfcdb4-71d4-46bb-b6e6-73b477c4b007",
+            "description": "Brewed every morning.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2c587be5-29cb-40c8-9ed3-0e1f1ef72743",
+            "name": "Fresh lemonade",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "9fd518c9-fc6b-4f75-a28e-f7d58c269d9a",
+                "name": "Regular",
+                "price": 400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0204988a-73e3-4345-ab6f-21effab92ca2",
+                "name": "Large",
+                "price": 525,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.508Z",
+            "categoryId": "26dfcdb4-71d4-46bb-b6e6-73b477c4b007",
+            "description": "Squeezed every morning.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fbee3802-fca6-453a-9bd9-9163fc601456",
+            "name": "Bottled soda",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "e70678dd-6b57-4cad-b411-2960378669de"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.515Z",
+            "categoryId": "26dfcdb4-71d4-46bb-b6e6-73b477c4b007",
+            "description": "Made with cane sugar, in a glass bottle.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8ed39eaf-6b03-4840-9ac6-4e0386fcc63d",
+            "name": "Sparkling water",
+            "image": null,
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:58:10.519Z",
+            "categoryId": "26dfcdb4-71d4-46bb-b6e6-73b477c4b007",
+            "description": "Mineral water, in a glass bottle.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:58:10.379Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T06:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "4d2ab382-ded4-44a4-a5e5-0eb6233a82be",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "7e6024b1-f637-4ecd-8da7-be5e496da789",
+            "name": "Pickles",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "96cb0c19-9a68-4f77-b975-8a89d143db7c",
+            "name": "Sliced onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "496bd0a2-f75d-4f2d-90d8-2a02820a5d98",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "98783f23-9c94-4d18-8ae8-b05bd67629d7",
+            "name": "Vinegar slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "62b3b47d-3e8b-4e92-948d-6e1ed0153635",
+            "name": "Melted cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.344Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "b976e2ac-d6ac-4e33-855a-993c1e91887c",
+        "max": 1,
+        "min": 1,
+        "name": "Bread",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "7295c7ae-6513-4b90-bcc4-412f0e753a4d",
+            "name": "White bread",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "72d124c6-8776-4840-984e-f5a83406a260",
+            "name": "Jalapeño cornbread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.339Z",
+        "description": ""
+      },
+      {
+        "id": "499dc7ce-3696-4ee6-8a3c-c98e154d0416",
+        "max": 1,
+        "min": 1,
+        "name": "Cut",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "d841b8e2-f5ad-410e-b28f-9f097598c6e6",
+            "name": "Moist",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7b9dbb58-6118-4eb0-8d93-d5f58135c72b",
+            "name": "Lean",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e803ab2d-6904-4750-a825-80529b054267",
+            "name": "Half and half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.285Z",
+        "description": "Moist is from the point, with the fat. Lean is from the flat."
+      },
+      {
+        "id": "e70678dd-6b57-4cad-b411-2960378669de",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "b51293c0-d5d3-4035-ba48-a899e2e79c44",
+            "name": "Cane-sugar cola",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "67a9e1b9-acb8-45e8-b451-28dc1bfddf8d",
+            "name": "Red cream soda",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6bb23504-2128-4bcb-8c66-575442819d10",
+            "name": "Grapefruit",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3f377dd1-08f0-4bb0-b5bc-715a5527a4d3",
+            "name": "Root beer",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.353Z",
+        "description": ""
+      },
+      {
+        "id": "b860a460-f8db-4369-8a78-84325123230f",
+        "max": 1,
+        "min": 1,
+        "name": "Link",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "6e500393-4dc2-4000-b006-0fd3a04a2f15",
+            "name": "Original beef",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bceee260-070f-45a0-8e04-0e429775960d",
+            "name": "Jalapeño cheddar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f43579b9-e3de-4d06-8f4c-61f3d8e01393",
+            "name": "Hot guts",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.311Z",
+        "description": ""
+      },
+      {
+        "id": "c6c918d4-e004-4288-8cc8-d169648bd31d",
+        "max": 5,
+        "min": 0,
+        "name": "On the tray",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "9b3ca30e-0d23-4dc7-9b6e-2691df95e2e0",
+            "name": "Pickles",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cdfd2c85-9163-48b9-a99b-8c8f9d31d257",
+            "name": "Sliced onion",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b5941abe-48bd-4b61-b926-9a8060c73186",
+            "name": "Pickled jalapeños",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2d5cc054-cdba-4d4d-9ee3-52838ba2778d",
+            "name": "White bread",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e4dac404-48d6-4d8b-9500-2cb990062552",
+            "name": "Sauce on the side",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.299Z",
+        "description": "Free. Sauce always comes on the side."
+      },
+      {
+        "id": "02a9dfbd-df16-42a1-9274-c0cdf869bccb",
+        "max": 1,
+        "min": 1,
+        "name": "Ribs",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "ade114ee-b877-49f2-a0f3-b5581c125bd4",
+            "name": "Pork spare ribs",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "376afd31-58a0-4266-baa8-338a91dbd0cf",
+            "name": "Baby back ribs",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.294Z",
+        "description": ""
+      },
+      {
+        "id": "43f6cc93-8548-4fdf-99bc-182b599c1c59",
+        "max": 2,
+        "min": 0,
+        "name": "Sauce on the side",
+        "usedBy": 12,
+        "options": [
+          {
+            "id": "4b67b71e-896f-4a5a-9303-a7b1225370f8",
+            "name": "House sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "390c5757-b84b-401d-a131-00cbf945fcd7",
+            "name": "Espresso chile sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6d94b711-486d-4be9-b2bd-8abf14595b14",
+            "name": "Mustard sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.305Z",
+        "description": "Up to two cups."
+      },
+      {
+        "id": "ceb27299-699f-4e3e-87b3-9db0e26d56b3",
+        "max": 1,
+        "min": 1,
+        "name": "Tea",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "303876d5-a9d5-42fb-9e8d-d291896ae5f8",
+            "name": "Sweet",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "29fecc1c-347a-4587-ac32-b42b728a1643",
+            "name": "Unsweet",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "df04f1d2-9b08-41a3-a062-e5f92873e687",
+            "name": "Half and half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.349Z",
+        "description": ""
+      },
+      {
+        "id": "291bc41a-0095-4a9e-876f-06ed30eefa3a",
+        "max": 3,
+        "min": 3,
+        "name": "Three meats",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "2fdbc553-03fc-4a43-80bf-a7a88576efcf",
+            "name": "Brisket",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1b90b9f3-a8ec-4359-9650-9d6a3372f598",
+            "name": "Pork ribs",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bb3081f2-7c18-47cd-8c04-a54d2c242996",
+            "name": "Turkey",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c5a018dd-e70a-41ef-8ffe-e556227c0111",
+            "name": "Pulled pork",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1e8c834f-372d-4fdb-85af-bba4b210521d",
+            "name": "Sausage link",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.323Z",
+        "description": "About a third of a pound each."
+      },
+      {
+        "id": "6e3de43a-4362-49a9-b137-78de89bf2fd3",
+        "max": 3,
+        "min": 3,
+        "name": "Three sides",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4c82e1c6-4d34-4a46-9332-a9a7f605fcb6",
+            "name": "Mac & cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d44fb988-73e3-4e10-afd0-eeb2ce042488",
+            "name": "Potato salad",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3f3acbf5-e0d2-497c-8d4b-4e6dc97527d4",
+            "name": "Pinto beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "53b8aae7-97cf-4e78-89f0-b57a115f35ac",
+            "name": "Vinegar slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a2cbda49-3c0a-4f3d-9bbb-b59071395cf5",
+            "name": "Creamed corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.334Z",
+        "description": "A pint of each."
+      },
+      {
+        "id": "20a6538b-aa5a-4181-a6ad-2dcb7bf2560f",
+        "max": 2,
+        "min": 2,
+        "name": "Two meats",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "fc9fb1b0-0451-4f1c-a968-5844db599fd1",
+            "name": "Brisket",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "49c8c2d3-8d04-43f0-81f8-ec0196477824",
+            "name": "Pork ribs",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b0b21d8f-dc8f-427b-98dc-4eedba82ed24",
+            "name": "Turkey",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7c07a3f9-8786-4870-9300-285bb8ea3670",
+            "name": "Pulled pork",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8e0286f8-d39c-4bed-bdcc-d4dff8e99627",
+            "name": "Sausage link",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.317Z",
+        "description": "About a third of a pound each."
+      },
+      {
+        "id": "7bbb1a11-4ef4-4ab9-8016-f1c2ef62d6c9",
+        "max": 2,
+        "min": 2,
+        "name": "Two sides",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "1a61d826-e73e-4550-bf31-7ef0cd22b955",
+            "name": "Mac & cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ae3cb88d-87ef-432e-8ae6-eb6096ec2d06",
+            "name": "Potato salad",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "edb1a06e-ef9a-40a8-bfd0-f6f701b7a538",
+            "name": "Pinto beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "33c4f301-ad6c-4721-ab09-559f31b10fa5",
+            "name": "Vinegar slaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "50ee0323-716e-4032-a1bb-862f66e2caa6",
+            "name": "Creamed corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.329Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Post Oak Smokehouse",
+    "phone": "+15125550163",
+    "email": "howdy@postoak-smokehouse.example",
+    "addressLine1": "1117 Cedar Yard Street",
+    "addressLine2": null,
+    "locality": "Austin",
+    "region": "TX",
+    "postcode": "78702",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Chicago",
+    "taxMode": "exclusive",
+    "taxRatePpm": 82500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 40,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:00",
+          "closes": "21:00",
+          "weekday": 5
+        },
+        {
+          "opens": "11:00",
+          "closes": "21:00",
+          "weekday": 6
+        },
+        {
+          "opens": "11:00",
+          "closes": "18:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "79a2c455-8859-4e5f-8e7b-5703c762f7b1",
+        "fee": 299,
+        "name": "East Austin",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": 6000,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T15:58:10.239Z"
+      },
+      {
+        "id": "e940749e-e7c3-456e-a5ce-a30430ba6396",
+        "fee": 399,
+        "name": "Cherrywood",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "78722"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.247Z"
+      },
+      {
+        "id": "f4364bc6-8d59-4171-b7f5-d54526bd6a38",
+        "fee": 449,
+        "name": "Mueller & Windsor Park",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "78723"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.254Z"
+      },
+      {
+        "id": "35fa15ca-0474-40df-91cc-6937a807ffc9",
+        "fee": 549,
+        "name": "Travis Heights",
+        "active": true,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "78704"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.262Z"
+      },
+      {
+        "id": "a992f48c-0b8e-4f5e-9dce-ec2ff874cb08",
+        "fee": 499,
+        "name": "Montopolis",
+        "active": false,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "78741"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:58:10.268Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

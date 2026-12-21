@@ -1,0 +1,310 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/bbq-postoak (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real smokehouse replaces them with its own.",
+  "photos": [
+    {
+      "name": "hero",
+      "master": "generated/hero",
+      "ratio": "4:5",
+      "width": 1280,
+      "widths": [
+        480,
+        720,
+        960,
+        1280
+      ],
+      "avif": true,
+      "alt": "From above: sliced brisket with a black pepper bark, two pork ribs, a cut sausage, white bread, pickles and onion on butcher paper"
+    },
+    {
+      "name": "share",
+      "master": "generated/hero",
+      "ratio": "40:21",
+      "width": 1200,
+      "position": "centre",
+      "widths": [],
+      "alt": "Sliced brisket, ribs and sausage on butcher paper"
+    },
+    {
+      "name": "brisket",
+      "master": "generated/brisket",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Seven slices of smoked brisket with a pepper bark and a pink smoke ring, pickles and onion beside them on butcher paper"
+    },
+    {
+      "name": "pork-ribs",
+      "master": "generated/pork-ribs",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Four smoked pork spare ribs with a dark glossy bark, cut between the bones, on butcher paper"
+    },
+    {
+      "name": "beef-rib",
+      "master": "generated/beef-rib",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A smoked beef short rib on its long bone, two thick slices cut from the end, on butcher paper"
+    },
+    {
+      "name": "turkey",
+      "master": "generated/turkey",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Six slices of smoked turkey breast with a peppery edge, fanned out on butcher paper"
+    },
+    {
+      "name": "pulled-pork",
+      "master": "generated/pulled-pork",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A mound of hand-pulled smoked pork with pieces of bark, pickled jalapeños beside it"
+    },
+    {
+      "name": "sausage",
+      "master": "generated/sausage",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Three smoked sausage links, one cut open to show jalapeño and cheddar, on butcher paper"
+    },
+    {
+      "name": "two-meat",
+      "master": "generated/two-meat",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A two-meat plate on butcher paper: brisket, pork ribs, potato salad, pinto beans, white bread and pickles"
+    },
+    {
+      "name": "tray",
+      "master": "generated/tray",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A tray for four: sliced brisket, a half rack of ribs, four sausages, three sides and white bread on butcher paper"
+    },
+    {
+      "name": "sandwich",
+      "master": "generated/sandwich",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A chopped brisket sandwich opened up to show the brisket, pickles and onion"
+    },
+    {
+      "name": "mac",
+      "master": "generated/mac",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Baked macaroni and cheese with a browned top in a paper bowl"
+    },
+    {
+      "name": "potato-salad",
+      "master": "generated/potato-salad",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Mustard potato salad with red potatoes, pickle and paprika in a paper bowl"
+    },
+    {
+      "name": "beans",
+      "master": "generated/beans",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Pinto beans in a red chile broth with pieces of brisket, in a paper bowl"
+    },
+    {
+      "name": "slaw",
+      "master": "generated/slaw",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Vinegar coleslaw of green and red cabbage and carrot in a paper bowl"
+    },
+    {
+      "name": "creamed-corn",
+      "master": "generated/creamed-corn",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Creamed corn flecked with jalapeño and black pepper in a paper bowl"
+    },
+    {
+      "name": "banana-pudding",
+      "master": "generated/banana-pudding",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "Banana pudding with sliced banana and vanilla wafers in a clear cup"
+    },
+    {
+      "name": "pecan-pie",
+      "master": "generated/pecan-pie",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A pecan pie in its tin with one slice cut out and set beside it"
+    },
+    {
+      "name": "iced-tea",
+      "master": "generated/iced-tea",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        320,
+        480,
+        720,
+        960
+      ],
+      "avif": true,
+      "alt": "A tall cup of iced tea with ice and a lemon wedge on butcher paper"
+    },
+    {
+      "name": "smoker",
+      "master": "generated/smoker",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "avif": true,
+      "alt": "A black steel offset smoker under a tin roof at dawn, its firebox open on burning post oak, smoke rising from the stack"
+    },
+    {
+      "name": "block",
+      "master": "generated/block",
+      "ratio": "4:5",
+      "width": 1200,
+      "widths": [
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alt": "A whole smoked brisket just unwrapped, one end sliced to show the smoke ring, a slicing knife beside it"
+    },
+    {
+      "name": "yard",
+      "master": "generated/yard",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "avif": true,
+      "alt": "Oxblood picnic tables on gravel under a live oak and string lights, a low white building behind"
+    }
+  ]
+}

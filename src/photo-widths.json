@@ -1,0 +1,131 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280
+  ],
+  "photos/share.jpg": [],
+  "photos/brisket.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pork-ribs.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/beef-rib.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/turkey.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pulled-pork.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/sausage.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/two-meat.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/tray.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/sandwich.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/mac.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/potato-salad.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/beans.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/slaw.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/creamed-corn.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/banana-pudding.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pecan-pie.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/iced-tea.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/smoker.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/block.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/yard.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}
