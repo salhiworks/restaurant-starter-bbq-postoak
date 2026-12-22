@@ -9,6 +9,9 @@ code. A few things are set once in the files, before the first deploy.
   sauce on the side, extras), what is sold out, opening and ordering hours,
   closures, delivery areas, payment methods, tax, pausing orders.** The
   website shows them as the dashboard sets them.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **The pit board:** the category "By the pound" is the board at the top of
   the home page, one row per meat and one column per size (¼ lb, ½ lb, 1 lb,
   a full rack). Give each meat its weights as *sizes* in the Menu section,

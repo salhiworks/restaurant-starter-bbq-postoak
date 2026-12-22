@@ -80,7 +80,37 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: true }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'Creamed corn': ['milk'],
+    'Jalapeño cheddar': ['milk'],
+    'Jalapeño cornbread': ['gluten', 'eggs', 'milk'],
+    'Mac & cheese': ['gluten', 'eggs', 'milk'],
+    'Melted cheddar': ['milk'],
+    'Mustard sauce': ['mustard'],
+    'Potato salad': ['eggs', 'celery', 'mustard'],
+    'Turkey': ['milk'],
+    'White bread': ['gluten'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const cut = await group({ name: 'Cut', description: 'Moist is from the point, with the fat. Lean is from the flat.', min: 1, max: 1, options: [o('Moist', 0, true), o('Lean'), o('Half and half')] });
   const ribCut = await group({ name: 'Ribs', min: 1, max: 1, options: [o('Pork spare ribs', 0, true), o('Baby back ribs', 200)] });
@@ -109,7 +139,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   // White bread comes free with the meat; it is listed with the meats that carry it.
   const BREAD = ['gluten'];
   await item({ categoryId: pound, name: 'Brisket', description: 'Prime brisket rubbed with salt and coarse pepper, smoked about fourteen hours.', variants: [v('¼ lb', 900), v('½ lb', 1750), v('1 lb', 3400)], groupIds: [cut, withIt, sauce], ...A([], BREAD), maxQuantity: 10 });
@@ -126,7 +156,7 @@ try {
   await item({ categoryId: sandwiches, name: 'Sausage wrap', description: 'A link split and griddled, wrapped in white bread with pickles and onion.', price: 900, groupIds: [link, sandwichAdd, sauce], ...A(['gluten'], ['milk']), maxQuantity: 10 });
   const SIDE = (name, description, al, tags) => item({ categoryId: sidesCat, name, description, variants: [v('Half pint', 450), v('Pint', 850), v('Quart', 1550)], ...al, dietaryTags: tags, maxQuantity: 10 });
   await SIDE('Mac & cheese', 'Elbows baked with sharp cheddar and a crisp top.', A(['gluten', 'milk', 'eggs']), ['vegetarian']);
-  await SIDE('Potato salad', 'Red potatoes, yellow mustard, dill pickle and celery.', A(['eggs', 'mustard']), ['vegetarian', 'gluten_free']);
+  await SIDE('Potato salad', 'Red potatoes, yellow mustard, dill pickle and celery.', A(['eggs', 'mustard', 'celery']), ['vegetarian', 'gluten_free']);
   await SIDE('Pinto beans', 'Slow-cooked with chile and brisket trimmings.', A([]), ['gluten_free', 'dairy_free']);
   await SIDE('Vinegar slaw', 'Cabbage and carrot in cider vinegar, no mayo. Cold and sharp.', A([]), ['vegan', 'gluten_free']);
   await SIDE('Creamed corn', 'Sweet corn cooked down with cream and a little jalapeño.', A(['milk']), ['vegetarian', 'gluten_free']);
